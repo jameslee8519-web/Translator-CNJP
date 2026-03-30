@@ -1,0 +1,20 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Python
+backend/venv/
+**/__pycache__/
+*.pyc
+
+# Env / secrets
+backend/.env
+.env
+
+# DB / local data
+backend/translator.db
+*.db
+
+# OS
+.DS_Store
+
